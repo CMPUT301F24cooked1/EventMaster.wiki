@@ -11,8 +11,10 @@ Meeting Notes:
 
 # Meeting 2:
 October 8 - Weekly Meeting W/ Sam
+Members in Attendance: Everyone
 
-To do:
+Meeting Notes:
+To do that Sam suggested:
 
 1. Update user stories to add the acceptance criteria in GitHub.
 2. Add assignee/assignees for each user story.
