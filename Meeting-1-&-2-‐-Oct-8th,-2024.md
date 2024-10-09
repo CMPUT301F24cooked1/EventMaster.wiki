@@ -14,7 +14,7 @@ Members in Attendance: Daniel, Inna, Nelson, Ellen, Ray
 October 8 - Weekly Meeting W/ Sam
 Members in Attendance: Everyone
 
-**Meeting Notes:  **
+**Meeting Notes:**
 
 To do list that Sam suggested:
   1. Update user stories to add the acceptance criteria in GitHub.
