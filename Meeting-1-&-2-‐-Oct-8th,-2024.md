@@ -1,7 +1,7 @@
 # Meeting 1:
 Members in Attendance: Daniel, Inna, Nelson, Ellen, Ray
 
-Meeting Notes:
+**Meeting Notes:**
 * Discussed the requirements for the storyboard
 * Looked over the CRC Cards
 * Worked on Project Part 2:
@@ -14,11 +14,11 @@ Meeting Notes:
 October 8 - Weekly Meeting W/ Sam
 Members in Attendance: Everyone
 
-Meeting Notes:
-To do that Sam suggested:
+**Meeting Notes:  **
 
-1. Update user stories to add the acceptance criteria in GitHub.
-2. Add assignee/assignees for each user story.
-3. Update Figma to show transitions from one page to another.
-4. Update Figma to display the data transferred from one page to another.
-5. Update Wiki in GitHub to show different parts of Project Part 2 and their respective links.
+To do list that Sam suggested:
+  1. Update user stories to add the acceptance criteria in GitHub.
+  2. Add assignee/assignees for each user story.
+  3. Update Figma to show transitions from one page to another.
+  4. Update Figma to display the data transferred from one page to another.
+  5. Update Wiki in GitHub to show different parts of Project Part 2 and their respective links.
