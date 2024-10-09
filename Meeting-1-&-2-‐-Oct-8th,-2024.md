@@ -4,8 +4,8 @@ Members in Attendance: Daniel, Inna, Nelson, Ellen, Ray
 Meeting Notes:
 * Discussed the requirements for the storyboard
 * Worked on Project Part 2:
-> *  Daniel worked on CRC Cards
-> * Inna, Nelson, Ray and Ellen worked on Storyboard
+  *  Daniel worked on CRC Cards
+  * Inna, Nelson, Ray and Ellen worked on Storyboard
 
 
 
