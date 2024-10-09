@@ -1,1 +1,1 @@
-[Meeting 1 & 2 - October 8th, 2024](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meeting-1-%E2%80%90-Oct-8th,-2024)
+[Meeting 1 & 2 - October 8th, 2024](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meeting-1-&-2-%E2%80%90-Oct-8th,-2024)
