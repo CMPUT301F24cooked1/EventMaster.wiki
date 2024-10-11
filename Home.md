@@ -12,5 +12,5 @@
 [Meetings List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meetings-List)
 
 # Project Part 1
-* https://github.com/CMPUT301F24cooked1/wagyu/blob/main/doc/team.txt
+* [Team](https://github.com/CMPUT301F24cooked1/wagyu/blob/main/doc/team.txt)
 # Project Part 2
