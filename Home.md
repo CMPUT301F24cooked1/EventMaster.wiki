@@ -15,4 +15,4 @@
 * [Team](https://github.com/CMPUT301F24cooked1/wagyu/blob/main/doc/team.txt)
 # Project Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
-* [CRC Cards](https://github.com/user-attachments/files/17369179/CRC_Cards.pdf)
+* ![CRC Cards](https://github.com/user-attachments/files/17369179/CRC_Cards.pdf)
