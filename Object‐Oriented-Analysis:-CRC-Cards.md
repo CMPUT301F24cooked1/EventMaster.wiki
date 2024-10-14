@@ -1,1 +1,1 @@
-d
+[CRC Cards](https://github.com/user-attachments/files/17369179/CRC_Cards.pdf)
