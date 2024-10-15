@@ -1,7 +1,7 @@
 ![Storyboard](https://github.com/user-attachments/assets/827969ed-5252-4663-b8e2-53ac8fd844af)
 
 * Entrant
-<img width="923" alt="Screenshot 2024-10-14 at 6 45 48 PM" src="https://github.com/user-attachments/assets/57cf945f-ca2b-47d8-be5c-3d356dd379a2">
+<img width="936" alt="Screenshot 2024-10-14 at 6 50 54 PM" src="https://github.com/user-attachments/assets/84407e4e-a690-4151-b574-664a2e1067cc">
 
 
 * Organizer
