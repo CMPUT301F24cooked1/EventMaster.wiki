@@ -40,3 +40,18 @@ Members in Attendance: Nelson, Ray, Inna, Daniel, Vansh
   * Ray
 * Updated acceptance criteria on all user stories: everyone
 * Storyboard flow finished: Vansh
+
+# Meeting 3 October 10, 2024
+Members in Attendance: Everyone
+
+**Meeting Notes:**
+* Talked to Sam about Project Part 3
+  * Watch out for combining UI Test and Unit Tests
+  * Use the feedback Sam gives us and fix the issues for our Part 3
+  * Update any changes in UI mockup
+  * Documenting meetings (add to github)
+  * Have a demo app to show basic functionality
+  * Firestore database set up before the half way point
+  * Send data to firestore
+  * For every class have documentation, description of what it does
+* Decided that next meeting will be Wednesday Oct 15th
