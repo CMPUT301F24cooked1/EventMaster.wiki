@@ -55,3 +55,9 @@ Members in Attendance: Everyone
   * Send data to firestore
   * For every class have documentation, description of what it does
 * Decided that next meeting will be Wednesday Oct 15th
+
+# Meeting 5 October 16, 2024
+Members in Attendance: Ellen, Inna, Nelson, Ray, Daniel
+
+**Meeting Notes:**
+* Create initial Android Studio Project
