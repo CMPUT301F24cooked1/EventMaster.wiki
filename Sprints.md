@@ -1,1 +1,1 @@
-i
+[Sprint 1 Planning](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprint-1-Planning)
