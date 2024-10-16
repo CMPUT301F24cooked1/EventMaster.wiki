@@ -41,7 +41,7 @@ Members in Attendance: Nelson, Ray, Inna, Daniel, Vansh
 * Updated acceptance criteria on all user stories: everyone
 * Storyboard flow finished: Vansh
 
-# Meeting 3 October 10, 2024
+# Meeting 4 October 15, 2024
 Members in Attendance: Everyone
 
 **Meeting Notes:**
