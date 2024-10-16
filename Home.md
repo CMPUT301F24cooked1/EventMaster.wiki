@@ -19,3 +19,4 @@
 * [Storyboard](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Storyboard)
 
 # Sprints
+[Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
