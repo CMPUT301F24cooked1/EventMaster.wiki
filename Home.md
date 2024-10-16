@@ -16,4 +16,7 @@
 # Project Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
 * [CRC Cards](https://github.com/CMPUT301F24cooked1/wagyu/wiki/CRC-Cards)
+
+# Sprints
+
 * [Storyboard](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Storyboard)
