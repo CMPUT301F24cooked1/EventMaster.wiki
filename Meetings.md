@@ -60,4 +60,7 @@ Members in Attendance: Everyone
 Members in Attendance: Ellen, Inna, Nelson, Ray, Daniel
 
 **Meeting Notes:**
-* Create initial Android Studio Project
+* Create initial Android Studio Project - Nelson and Ray
+* Added firebase to the project - Nelson
+* Created weekly sprint planning - Inna and Ellen
+  * assigned userstories to individuals and made a plan on what to finish this week
