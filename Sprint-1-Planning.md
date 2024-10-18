@@ -20,9 +20,9 @@
   (it may change)
 
   ### Pages to be created from storyboard
-  * Create home screen 
-  * Create profile screen 
-  * Create setting screen 
-  * Create facility screen
-  * Create view events screen
-  * Create password to admin 
+  * Create home screen - Ellen
+  * Create profile screen - Nelson
+  * Create setting screen - Inna
+  * Create facility screen - Daniel
+  * Create view events screen - Vansh
+  * Create password to admin - Ray
