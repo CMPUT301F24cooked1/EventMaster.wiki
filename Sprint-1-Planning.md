@@ -15,7 +15,7 @@
   * US 02.01.03 Daniel
   * US 02.01.02 Vansh
   * US 02.01.01 Daniel
-  * US 01.04.03 Inna
+  * US 01.04.03 Inna  
   (it may change)
 
   ### Pages to be created from storyboard
