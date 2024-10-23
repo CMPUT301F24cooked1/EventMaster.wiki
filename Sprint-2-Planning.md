@@ -1,0 +1,33 @@
+# Attendees  
+- Inna  
+- Ellen  
+- Nelson  
+- Ray  
+- Daniel  
+- Vansh  
+
+# Time Frame 
+- October 23 to October 30  
+
+# Sprint Plan and Assignments  
+
+Fixes:
+- Crc Cards: Daniel - finish CRC Cards
+- Storyboard: Ray & Vansh- data flow, Vansh & Nelson - fix/add storyboard, Inna, Ellen & Nelson works on realistic data
+- User stories : Ellen - fix user stories
+
+User Stories Assigned:
+Entrant:
+- 01.06.01 QR Code - Whoever has time
+- 01.01.01 Joining Waiting List - Nelson
+- 01.01.02 Unjoining Waiting List - Nelson
+- 01.05.01 Another chance at being chosen - Whoever has time
+- 01.04.01 Getting Selected Notification - Inna
+- 01.04.02 Not getting Selected Notification - Inna
+- 01.03.01 Upload a profile Picture - Ellen
+
+Organizer:
+- 
+
+Admin:
+- Ray works on Admin Class
