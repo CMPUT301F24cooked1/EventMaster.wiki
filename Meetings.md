@@ -104,11 +104,11 @@ How we worked on the Feedback from Sam:
 * Need a screen after creating an event -> it has to have QR code that is made after creating an event  
 -TBD
 * Attendees/declined/waiting lists -> have a button to send notifications 
-- When the "Choose" button is clicked as an organizer, it sends a notification to the users.
+-When the "Choose" button is clicked as an organizer, it sends a notification to the users.
 * If things are automatic, we have to put it in our backlog  
-- Since Notifcations are sent by click of a button, there is no automacy
+-Since Notifcations are sent by click of a button, there is no automacy
 * Adding a button instead of having notifications sent out automatically 
-- Already Done Prior to receiving feedback 
+-Already Done Prior to receiving feedback 
 * Label data between screens  
 -TBD
 * Use realistic data for screens
