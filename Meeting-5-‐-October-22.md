@@ -1,4 +1,4 @@
-Meeting with Sam
+Meeting with Sam  
 Attendees: Ray, Nelson, Inna, Ellen, Daniel, Vansh (came later)
 
 Went through sprint meeting with Sam
