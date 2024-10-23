@@ -16,6 +16,7 @@ Fixes:
 - Storyboard: Ray & Vansh- data flow, Vansh & Nelson - fix/add storyboard, Inna, Ellen & Nelson works on realistic data
 - User stories : Ellen - fix user stories
 
+
 User Stories Assigned:
 Entrant:
 - 01.06.01 QR Code - Whoever has time
@@ -31,3 +32,7 @@ Organizer:
 
 Admin:
 - Ray works on Admin Class
+
+# Reminders
+- Write javadoc on all your classes and methods
+- Write test codes
