@@ -28,7 +28,12 @@ Entrant:
 - 01.03.01 Upload a profile Picture - Ellen  
 
 Organizer:  
-- 
+- 02.01.01 Create Event + QR Code - Vansh
+- 02.01.02 Store Event + QR Code - Vansh
+- 02.01.03 Edit/Create Facility - Daniel
+- 02.03.01 Limit Entrants - Vansh
+- 02.04.01 Upload Event Poster - Vansh
+- 02.04.02 Update Event Poster - Daniel
 
 Admin:  
 - Ray works on Admin Class
