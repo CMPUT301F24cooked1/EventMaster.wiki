@@ -17,7 +17,7 @@ Fixes:
 - User stories : Ellen - fix user stories
 
 
-User Stories Assigned:
+User Stories Assigned:  
 Entrant:
 - 01.06.01 QR Code - Whoever has time
 - 01.01.01 Joining Waiting List - Nelson
@@ -25,12 +25,12 @@ Entrant:
 - 01.05.01 Another chance at being chosen - Whoever has time
 - 01.04.01 Getting Selected Notification - Inna
 - 01.04.02 Not getting Selected Notification - Inna
-- 01.03.01 Upload a profile Picture - Ellen
+- 01.03.01 Upload a profile Picture - Ellen  
 
-Organizer:
+Organizer:  
 - 
 
-Admin:
+Admin:  
 - Ray works on Admin Class
 
 # Reminders
