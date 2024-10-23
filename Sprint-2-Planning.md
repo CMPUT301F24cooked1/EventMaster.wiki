@@ -19,7 +19,7 @@ Fixes:
 
 User Stories Assigned:  
 Entrant:
-- 01.06.01 QR Code - Whoever has time
+- 01.06.01 QR Code - Whoever has time(*)
 - 01.01.01 Joining Waiting List - Nelson
 - 01.01.02 Unjoining Waiting List - Nelson
 - 01.05.01 Another chance at being chosen - Whoever has time
@@ -37,6 +37,8 @@ Organizer:
 
 Admin:  
 - Ray works on Admin Class
+
+(*) - Indicates Dependencies on other Classes ie, for 01.06.01 QR Code, Entrant Assignees need to wait on Organizer Assignees to complete storing the QR code on the firebase as a hash data for users to be able to view the QR code as an Entrant.
 
 # Reminders
 - Write javadoc on all your classes and methods
