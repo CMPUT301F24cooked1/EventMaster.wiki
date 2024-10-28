@@ -13,7 +13,7 @@
 
 Fixes:
 - Crc Cards: Daniel - finish CRC Cards
-- Storyboard: Ray & Vansh- data flow | Vansh & Nelson - fix/add storyboard | Inna, Ellen & Nelson works on realistic data
+- Storyboard: Ray - data flow | Nelson & Inna - fix/add storyboard | Ellen works on realistic data
 - User stories : Ellen - fix user stories
 
 
