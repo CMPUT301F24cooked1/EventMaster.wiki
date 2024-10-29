@@ -98,11 +98,11 @@ Sprint Planning 2 ...
 How we worked on the Feedback from Sam:
 
 * Structure the CRC cards so they are under each header  
--TBD
-* Entrant, Admin, Organizer and the separate actions that they perform  
--TBD
+- Daniel is working on it
+* Seperate Entrant, Admin, Organizer and the separate actions that they perform for CRC Cards
+- Daniel is workin on it
 * Need a screen after creating an event -> it has to have QR code that is made after creating an event  
--TBD
+- Vansh did this on android studio, Ellen added it to figma
 * Attendees/declined/waiting lists -> have a button to send notifications                               
 -When the "Choose" button is clicked as an organizer, it sends a notification to the users.
 * If things are automatic, we have to put it in our backlog                                                    
@@ -110,8 +110,8 @@ How we worked on the Feedback from Sam:
 * Adding a button instead of having notifications sent out automatically                                          
 -Already Done Prior to receiving feedback 
 * Label data between screens  
--TBD
+- Ray did this
 * Use realistic data for screens
--TBD
+- Ellen did this
   
 
