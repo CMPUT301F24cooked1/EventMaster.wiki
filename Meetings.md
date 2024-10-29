@@ -114,4 +114,7 @@ How we worked on the Feedback from Sam:
 * Use realistic data for screens
 - Ellen did this
   
+# Meeting 8 October 29, 2024
+Weekly Meeting with Sam: everyone!!
 
+Feedback:
