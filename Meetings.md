@@ -113,6 +113,8 @@ How we worked on the Feedback from Sam:
 - Ray did this
 * Use realistic data for screens
 - Ellen did this
+
+Refer to this [Sprint 2 Meeting Notes](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprint-2-Planning)
   
 # Meeting 8 October 29, 2024
 Weekly Meeting with Sam: everyone!!
