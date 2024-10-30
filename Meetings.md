@@ -120,3 +120,31 @@ Refer to this [Sprint 2 Meeting Notes](https://github.com/CMPUT301F24cooked1/wag
 Weekly Meeting with Sam: everyone!!
 
 Feedback:
+- notifications:
+  - Sam thinks we should put a notify button for every list where organizers can send notifs to those people in the list
+  - People who already got the notification sent should not be sent another notification
+  - When people decline, they should be sampled from the list of people who didn't get picked
+  - have 2 screens, a rejected screen where users didn't get chosen and a declined list where people declined the invite
+- profile pictures:
+  - any photo that's replaced will not show up in the firebase / admin delete image screen
+- Use realistic data on figma
+
+- Testing:
+  - Unit test : 
+  - entrants -> checks for how many parameters, confirms how many constructors is expected
+  - don't have name and email, make sure they don't join the waiting list
+  - input tests, make sure each input accepts the correct inputs
+  - at least 10 unit tests and 10 unit tests for UI tests
+  - are the buttons clicked, do they go to the right screens, etc.
+  - Think about what the app needs and what will break the app, test them
+- Start UML diagram - make sure it captures all the classes that have attributes
+- Have documentation for every class - what each class does and methods
+- There's a unique thing we can implement that will allow us to get extra parts 
+
+- Edge Cases: (places we could potentially lose marks)
+  - not having enough unit tests / UI tests
+  - didn't address the feedback he gave us
+  - MVC folders, - put all the models in the same folder, all activities in the same folder, etc. -> not required but suggested
+
+
+
