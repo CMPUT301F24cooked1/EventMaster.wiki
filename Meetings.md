@@ -91,7 +91,6 @@ Feedback from Sam:
 # Meeting 7 October 23, 2024
 Members in Attendance: Ellen, Inna, Nelson, Ray, Daniel, Vansh
 
-(Someone add stuff here)
 Sprint Planning 2 ...
 
 
