@@ -41,3 +41,7 @@ Admin:
 # Reminders
 - Write javadoc on all your classes and methods
 - Write test codes
+
+# Review:
+- screens were all made
+- Most user stories were finished from last week
