@@ -146,4 +146,15 @@ Feedback:
   - MVC folders, - put all the models in the same folder, all activities in the same folder, etc. -> not required but suggested
 
 
+# Meeting 9 Nov 5, 2024
+Attendance: Everyone!!
+
+Feedback:
+- profile picture should be unique (can be done later)
+- MVC - separate the classes to different folders
+- Unit Tests - 1 per user story
+- UI - have to do for all classes
+- Extra Features:
+  - dark/light mode
+  - dashboard with data
 
