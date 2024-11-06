@@ -157,4 +157,5 @@ Feedback:
 - Extra Features:
   - dark/light mode
   - dashboard with data
+- if app crashes, we lost marks
 
