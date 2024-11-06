@@ -25,3 +25,11 @@ User stories:
 - 02.02.01 View entrants who joined the waiting list - Vansh
 
 - Admin Class XLMs and being able to delete data - Ray
+
+# Review from last sprint:
+- Worked on CRC Cards - still in progress
+- storyboard has been all fixed
+- userstories has also been all fixed
+- QR code & uploading a pfp was finished
+- Joining waiting list and unjoining is work in progress
+- Organizer user stories were nearly all done, had some fixed to still be done
