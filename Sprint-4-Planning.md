@@ -1,1 +1,22 @@
 Attendees: Vansh, Daniel, Inna, Nelson, Ray
+
+Went over marking rubric for Project Part 3
+
+TODO for halfway checkpoint:
+ - Finish up CRC cards
+
+ - Clean up codebase, remove all unnecessary comments
+      - JavaDocs for all classes
+
+ - Implement MVC (if we have time)
+
+ - Test cases for Admin and Organizer
+
+ - UML for Entrants is complete
+      - Finish up for Admin and Organizer
+
+ - Upload changes to storyboard and CRC
+
+
+
+
