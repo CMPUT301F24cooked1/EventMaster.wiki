@@ -17,7 +17,7 @@ TODO for halfway checkpoint:
 
  - Upload changes to storyboard and CRC
 
-* Review
+# Review
 - Uml has some touch up to do but mainly finished
 - Storyboard is complete
 - Just have to touch up from last week
