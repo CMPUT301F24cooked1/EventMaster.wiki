@@ -1,0 +1,1 @@
+Attendees: Vansh, Daniel, Inna, Nelson, Ray
