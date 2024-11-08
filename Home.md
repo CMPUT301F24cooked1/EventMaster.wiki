@@ -23,6 +23,6 @@
 * [UML Diagram](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/UML-Diagram)
 * [Sprint Planning & Review](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
 * [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
-* [Javadoc](https://github.com/CMPUT301F24cooked1/EventMaster/tree/main/doc/javadocs)
+* [Javadocs](https://github.com/CMPUT301F24cooked1/EventMaster/tree/main/doc/javadocs)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
