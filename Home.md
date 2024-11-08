@@ -19,5 +19,6 @@
 * [Storyboard](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Storyboard)
 # Project Part 3
 * [Storyboard](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Storyboard-part-3)
+* [CRC Cards](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/CRC-part-3)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
