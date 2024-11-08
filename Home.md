@@ -22,5 +22,6 @@
 * [CRC Cards](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/CRC-part-3)
 * [UML Diagram](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/UML-Diagram)
 * [Sprint Planning & Review](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
