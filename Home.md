@@ -21,5 +21,6 @@
 * [Storyboard](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Storyboard-part-3)
 * [CRC Cards](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/CRC-part-3)
 * [UML Diagram](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/UML-Diagram)
+* [Sprint Planning & Review](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
