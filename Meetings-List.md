@@ -6,4 +6,5 @@
 [Meeting 6 - October 22nd, 2024](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meetings#meeting-6-october-22-2024)           
 [Meeting 7 - October 23rd, 2024](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meetings#meeting-7-october-23-2024)  
 [Meeting 8 - October 29th, 2024](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Meetings#meeting-8-october-29-2024)  
-[Meeting 9 - November 5th, 2024](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Meetings#meeting-9-nov-5-2024)
+[Meeting 9 - November 5th, 2024](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Meetings#meeting-9-nov-5-2024)  
+[Meeting 10 - November 19th, 2024](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Meetings#meeting-10-nov-19-2024)
