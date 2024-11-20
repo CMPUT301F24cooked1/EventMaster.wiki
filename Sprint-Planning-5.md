@@ -13,7 +13,8 @@ Fix Profile picture - Ellen  - Do this before Nov 21
 
 Organizer:                                              
 US 02.07.01 Send notifications to waiting list entrants - Daniel                                 
-US 02.07.02 Send notifications to invited entrants - Daniel
+US 02.07.02 Send notifications to invited entrants - Daniel                                  
+View Rejected/Unchosen Entrants List - Vansh
 
 Admin:  
 US 03.06.01 Browse Images - Ray  
