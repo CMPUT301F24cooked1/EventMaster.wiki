@@ -11,9 +11,8 @@ US 01.05.03 Be able to decline invite - Inna, Ellen
 Rejoin waitlist - Nelson  
 Fix Profile picture - Ellen  - Do this before Nov 21
 
-Organizer:
-US 02.07.01 Send notifications to waiting list entrants - Daniel
-
+Organizer:                                              
+US 02.07.01 Send notifications to waiting list entrants - Daniel                                 
 US 02.07.02 Send notifications to invited entrants - Daniel
 
 Admin:  
