@@ -164,4 +164,15 @@ Attendance: Everyone!!
 
 We demoed our app to Sam and he gave us feedback.  
 
-Feedback:  
+Feedback:
+- Transitions have to be better - tell the audience what the next person is presenting
+- Modify the story of our presentation, make sure that we are saying we are solving the problem of not having enough capacity of accommodating everyone but we are giving them a fair chance at choosing
+- Fix the constraints
+- Remove text on QR code
+- Make the button to scan better?
+- Keep the skip QR code button and fix it so it looks better
+- Lots of empty spaces we should add stuff to it
+- Keep the fonts the same
+- UI needs retouching
+- No device ID for admin in profile
+
