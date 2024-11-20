@@ -159,3 +159,9 @@ Feedback:
   - dashboard with data
 - if app crashes, we lost marks
 
+# Meeting 10 Nov 19, 2024
+Attendance: Everyone!!  
+
+We demoed our app to Sam and he gave us feedback.  
+
+Feedback:  
