@@ -8,7 +8,8 @@ US 01.05.03 Be able to decline invite - Inna, Ellen
 - wait until Daniel does notif for this ^^  
 - Hopefully be done this before Nov 26
 
-Rejoin waitlist - Nelson  
+US 01.05.01 Rejoin waitlist - Nelson  
+US 01.08.01 Warning about geolocation - Nelson    
 Fix Profile picture - Ellen  - Do this before Nov 21
 
 Organizer:                                              
