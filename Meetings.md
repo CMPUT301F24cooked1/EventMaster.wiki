@@ -176,3 +176,14 @@ Feedback:
 - UI needs retouching
 - No device ID for admin in profile
 
+
+# Meeting 11 Nov 26, 2024
+Attendance: Everyone!!  
+
+We demoed our app to Sam and he gave us feedback.  
+
+Feedback:
+- Work on the Demo, make it engaging
+- Fix up the UI, add BottomNavigationBar to all the screens
+- Chnage up camera icon while trying to join an event
+- Add full coverage testing
