@@ -26,5 +26,6 @@
 * [Javadocs](https://github.com/CMPUT301F24cooked1/EventMaster/tree/main/doc/javadocs)
 # Project Part 4
 * [UML Diagram](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/UML-Diagram-Part-4)
+* [Storyboard](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Storyboard-Part-4)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
