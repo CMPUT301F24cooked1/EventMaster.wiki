@@ -24,5 +24,6 @@
 * [Sprint Planning & Review](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
 * [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
 * [Javadocs](https://github.com/CMPUT301F24cooked1/EventMaster/tree/main/doc/javadocs)
+# Project Part 4
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
