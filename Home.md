@@ -27,5 +27,7 @@
 # Project Part 4
 * [UML Diagram](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/UML-Diagram-Part-4)
 * [Storyboard](https://github.com/CMPUT301F24cooked1/EventMaster/wiki/Storyboard-Part-4)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24cooked1/projects/1)
+* [Sprint Planning & Review](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
 # Sprints
 [Sprints List](https://github.com/CMPUT301F24cooked1/wagyu/wiki/Sprints)
