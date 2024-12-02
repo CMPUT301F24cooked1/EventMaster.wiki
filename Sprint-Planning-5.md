@@ -23,3 +23,7 @@ Bottom Navigation View Added - Vansh
 Admin:  
 US 03.06.01 Browse Images - Ray  
 US 03.01.01 Remove Events - Ray  
+
+Review:
+- Everything was finished and more
+- All the userstories were finished!!
